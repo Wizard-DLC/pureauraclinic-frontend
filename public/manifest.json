@@ -1,0 +1,21 @@
+{
+  "name": "Pure Aura Clinic",
+  "short_name": "Pure Aura",
+  "description": "Luxury beauty treatments in Almere Centrum",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDF2F8",
+  "theme_color": "#EC4899",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/icon-192x192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
