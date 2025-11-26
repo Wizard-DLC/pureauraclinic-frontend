@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Pure Aura Clinic - Premium Beauty Treatments',
     description: 'Experience luxury beauty treatments at Pure Aura Clinic in Almere Centrum',
-    url: 'https://pureaura.clinic',
+    url: 'https://pureauraclinic.nl',
     siteName: 'Pure Aura Clinic',
     images: [
       {

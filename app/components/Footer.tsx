@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { MapPin, Phone, Mail, Instagram, Facebook, Youtube, Heart, Shield, Award } from 'lucide-react';
+import { MapPin, Phone, Mail, Instagram, Facebook, Youtube, Music, Heart, Shield, Award } from 'lucide-react';
 import Image from 'next/image';
 
 const Footer = () => {
@@ -30,20 +30,26 @@ const Footer = () => {
     {
       icon: Instagram,
       name: 'Instagram',
-      url: 'https://instagram.com/pureaura.clinic',
+      url: 'https://instagram.com/pureauraclinic.nl',
       color: 'hover:text-pink-500'
     },
     {
       icon: Facebook,
       name: 'Facebook',
-      url: 'https://facebook.com/pureaura.clinic',
+      url: 'https://facebook.com/pureauraclinic.nl',
       color: 'hover:text-blue-500'
     },
     {
       icon: Youtube,
       name: 'YouTube',
-      url: 'https://youtube.com/@pureaura.clinic',
+      url: 'https://youtube.com/@pureauraclinic.nl',
       color: 'hover:text-red-500'
+    },
+    {
+      icon: Music,
+      name: 'TikTok',
+      url: 'https://tiktok.com/@pureauraclinic.nl',
+      color: 'hover:text-black'
     }
   ];
 
@@ -196,8 +202,8 @@ const Footer = () => {
               
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-pink-500 flex-shrink-0" />
-                <a href="mailto:info@pureaura.clinic" className="text-gray-400 hover:text-white transition-colors duration-200 text-sm">
-                  info@pureaura.clinic
+                <a href="mailto:info@pureauraclinic.nl" className="text-gray-400 hover:text-white transition-colors duration-200 text-sm">
+                  info@pureauraclinic.nl
                 </a>
               </div>
             </div>

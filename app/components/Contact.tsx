@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { MapPin, Phone, Mail, Clock, Instagram, Facebook, Youtube } from 'lucide-react';
+import { MapPin, Phone, Mail, Clock, Instagram, Facebook, Youtube, Music } from 'lucide-react';
 
 const Contact = () => {
   const { t } = useTranslation();
@@ -27,8 +27,8 @@ const Contact = () => {
     {
       icon: Mail,
       title: t('contact.email'),
-      details: ['info@pureaura.clinic'],
-      link: 'mailto:info@pureaura.clinic'
+      details: ['info@pureauraclinic.nl'],
+      link: 'mailto:info@pureauraclinic.nl'
     },
     {
       icon: Clock,
@@ -45,20 +45,26 @@ const Contact = () => {
     {
       icon: Instagram,
       name: 'Instagram',
-      url: 'https://instagram.com/pureaura.clinic',
+      url: 'https://instagram.com/pureauraclinic.nl',
       color: 'hover:text-pink-600'
     },
     {
       icon: Facebook,
       name: 'Facebook',
-      url: 'https://facebook.com/pureaura.clinic',
+      url: 'https://facebook.com/pureauraclinic.nl',
       color: 'hover:text-blue-600'
     },
     {
       icon: Youtube,
       name: 'YouTube',
-      url: 'https://youtube.com/@pureaura.clinic',
+      url: 'https://youtube.com/@pureauraclinic.nl',
       color: 'hover:text-red-600'
+    },
+    {
+      icon: Music,
+      name: 'TikTok',
+      url: 'https://tiktok.com/@pureauraclinic.nl',
+      color: 'hover:text-black'
     }
   ];
 

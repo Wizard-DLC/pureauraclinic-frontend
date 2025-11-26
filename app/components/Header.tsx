@@ -27,10 +27,23 @@ const Header = () => {
     }
   };
 
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+  const navigateToSection = (sectionId: string) => {
+    // Check if we're on the home page
+    const currentPath = typeof window !== 'undefined' ? window.location.pathname : '/';
+    
+    if (currentPath === '/') {
+      // We're on home page, scroll to section
+      const element = document.getElementById(sectionId);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
+    } else {
+      // We're on another page, navigate to home page with section
+      if (sectionId === 'home') {
+        window.location.href = '/';
+      } else {
+        window.location.href = `/#${sectionId}`;
+      }
     }
     setIsMenuOpen(false);
   };
@@ -95,19 +108,19 @@ const Header = () => {
             {/* Desktop Navigation */}
             <div className="hidden md:flex items-center space-x-8">
               <button
-                onClick={() => scrollToSection('home')}
+                onClick={() => navigateToSection('home')}
                 className="text-gray-700 hover:text-pink-600 transition-colors duration-200 font-medium"
               >
                 {t('nav.home')}
               </button>
               <button
-                onClick={() => scrollToSection('about')}
+                onClick={() => navigateToSection('about')}
                 className="text-gray-700 hover:text-pink-600 transition-colors duration-200 font-medium"
               >
                 {t('nav.about')}
               </button>
               <button
-                onClick={() => scrollToSection('services')}
+                onClick={() => navigateToSection('services')}
                 className="text-gray-700 hover:text-pink-600 transition-colors duration-200 font-medium"
               >
                 {t('nav.services')}
@@ -119,19 +132,19 @@ const Header = () => {
                 {t('nav.reviews')}
               </a>
               <button
-                onClick={() => scrollToSection('gallery')}
+                onClick={() => navigateToSection('gallery')}
                 className="text-gray-700 hover:text-pink-600 transition-colors duration-200 font-medium"
               >
                 {t('nav.gallery')}
               </button>
               <button
-                onClick={() => scrollToSection('contact')}
+                onClick={() => navigateToSection('contact')}
                 className="text-gray-700 hover:text-pink-600 transition-colors duration-200 font-medium"
               >
                 {t('nav.contact')}
               </button>
               <button
-                onClick={() => scrollToSection('booking')}
+                onClick={() => navigateToSection('booking')}
                 className="btn-primary"
               >
                 {t('nav.booking')}
@@ -153,19 +166,19 @@ const Header = () => {
           <div className="md:hidden bg-white border-t border-gray-200 shadow-lg">
             <div className="container mx-auto py-1 px-4 space-y-1">
               <button
-                onClick={() => scrollToSection('home')}
+                onClick={() => navigateToSection('home')}
                 className="block w-full text-left py-2 text-gray-700 hover:text-pink-600 transition-colors duration-200 font-medium"
               >
                 {t('nav.home')}
               </button>
               <button
-                onClick={() => scrollToSection('about')}
+                onClick={() => navigateToSection('about')}
                 className="block w-full text-left py-2 text-gray-700 hover:text-pink-600 transition-colors duration-200 font-medium"
               >
                 {t('nav.about')}
               </button>
               <button
-                onClick={() => scrollToSection('services')}
+                onClick={() => navigateToSection('services')}
                 className="block w-full text-left py-2 text-gray-700 hover:text-pink-600 transition-colors duration-200 font-medium"
               >
                 {t('nav.services')}
@@ -177,19 +190,19 @@ const Header = () => {
                 {t('nav.reviews')}
               </a>
               <button
-                onClick={() => scrollToSection('gallery')}
+                onClick={() => navigateToSection('gallery')}
                 className="block w-full text-left py-2 text-gray-700 hover:text-pink-600 transition-colors duration-200 font-medium"
               >
                 {t('nav.gallery')}
               </button>
               <button
-                onClick={() => scrollToSection('contact')}
+                onClick={() => navigateToSection('contact')}
                 className="block w-full text-left py-2 text-gray-700 hover:text-pink-600 transition-colors duration-200 font-medium"
               >
                 {t('nav.contact')}
               </button>
               <button
-                onClick={() => scrollToSection('booking')}
+                onClick={() => navigateToSection('booking')}
                 className="btn-primary w-full mt-4"
               >
                 {t('nav.booking')}
